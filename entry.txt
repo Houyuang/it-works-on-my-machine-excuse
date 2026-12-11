@@ -1,0 +1,1 @@
+It works on my machine — my laptop runs Bangkok time, prod runs UTC, the 3 a.m. job fired at 10 a.m., and Maya re-ran the demo twice and watched it die both times, so prod owes me an apology.
